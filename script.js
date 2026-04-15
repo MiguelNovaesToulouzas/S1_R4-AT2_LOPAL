@@ -1,13 +1,9 @@
-let altPessoa = Number(prompt("Qual a sua altura em metros?"));
+let senhaUsu  = (prompt("Insira uma senha para o cadastro"));
 
-if(isNaN(altPessoa)) {
-    alert("Não é um número");
-} else {
-
-    if(altPessoa >= 1.40){
-        alert(`Você tem altura suficiente para entrar no brinquedo!`);
+let senhaConfirm = (prompt("Para fins de segurança insira a sua senha novamente:"));
+if(senhaConfirm == senhaUsu){
+        alert(`Acesso permitido`);
 
 } else {
-    alert(`Você não tem altura suficiente para entrar no brinquedo`);
-}
+    alert(`Acesso negado, apagando todos os arquivos e contas`);
 }
